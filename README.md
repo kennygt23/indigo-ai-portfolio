@@ -8,9 +8,9 @@ A caller asks for a Saturday appointment. The call ends, the CRM goes offline an
 
 I build the handoffs behind that moment. The rep needs one accurate note, a clear request and someone responsible for following up. These examples show how I connect voice assistants, CRM records, automated tasks and reporting.
 
-**[Explore the six interactive examples](index.html)** · [Review the code](examples.js) · [Read the tests](examples.test.js)
+**[Try the six live demos](https://kennygt23.github.io/indigo-ai-portfolio/)** · [Review the code](examples.js) · [Read the tests](examples.test.js)
 
-Download `index.html` and open it in a browser to try 18 scenarios. Everything runs locally with fictional inputs. The diagrams describe selected work at Indigo. The example code was written specifically for this portfolio.
+Select a project and try any of its three scenarios. For offline use, download [index.html](index.html) and open it in a browser. Everything runs locally with fictional inputs. The diagrams describe selected work at Indigo. The example code was written specifically for this portfolio.
 
 ## Find a project
 
